@@ -1,0 +1,13 @@
+[project]
+name = "books-etl"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "apache-airflow>=3.2.2",
+    "apache-airflow-providers-postgres>=6.7.0",
+    "beautifulsoup4>=4.14.3",
+    "pandas>=3.0.3",
+    "requests>=2.34.2",
+]
